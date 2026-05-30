@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(sudo chown -R 501:20 \"/Users/xiaoxin/.npm\")",
+      "Bash(rm -rf /Users/xiaoxin/.npm/_cacache/content-v2/sha512/a4/2f 2>&1 && echo \"Removed\" || echo \"Cannot remove\")",
+      "Bash(npm install *)",
+      "Bash(npm config *)",
+      "Bash(curl -sSfL -o lina.jpg \"https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&fit=crop&crop=face\" --max-time 15)",
+      "Bash(curl -sSfL -o xiaoya.jpg \"https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=200&fit=crop&crop=face\" --max-time 15)",
+      "Bash(npm run *)",
+      "Bash(git init *)",
+      "Bash(git add *)"
+    ],
+    "additionalDirectories": [
+      "/Users/xiaoxin/.npm/_cacache/content-v2/sha512/a4"
+    ]
+  }
+}
